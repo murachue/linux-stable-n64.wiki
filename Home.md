@@ -39,7 +39,9 @@ $ make
 
 # try commands!
 
-keymap: https://speakerdeck.com/murachue/nintendou64?slide=19 <br>
+Input via `ruby tty64.rb /dev/ttyUSB0` (ttyE0), or Controller Bros.!
+
+controller keymap: https://speakerdeck.com/murachue/nintendou64?slide=19 <br>
 (detail: https://github.com/murachue/buildroot/blob/9d2f6f707c54020bff6b502ad90ec7d4d8fd184f/n64/_userprogs/joytty.c#L201 )
 
 * `uname -a`
