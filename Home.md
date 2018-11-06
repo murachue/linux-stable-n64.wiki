@@ -1,6 +1,6 @@
 Linux on Nintendo 64 with EverDrive-64 v3
 
-![Works on my machine](https://lh5.googleusercontent.com/uVIWFpMKueq1_FtnMUb7HlujMyvn0cmmF9DYmxWdbG12NAFadHLKu5PTZPu8Swl4Xdd1D--iM1YvFg=w1110-h878)
+![Works on my machine](https://drive.google.com/uc?id=1TusZIJvxOFqCpwrcuUhQ9y32YHzcHyB0)
 
 (Image: [Jon Galloway. CC BY-SA 3.0](https://discourse.codinghorror.com/t/the-works-on-my-machine-certification-program/599/82))
 
